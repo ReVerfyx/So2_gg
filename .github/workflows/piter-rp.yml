@@ -2,7 +2,7 @@ name: Build and publish Piter RP v0.2
 on:
   push:
     branches: [piter-rp-v02]
-    paths: [piter-source/READY]
+    paths: [piter-source/READY, .github/workflows/piter-rp.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -44,8 +44,23 @@ jobs:
           ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
         run: |
           test -n "$ROBLOX_API_KEY" || { echo "::error::ROBLOX_API_KEY is missing"; exit 1; }
-          curl --fail-with-body --silent --show-error --request POST \
-            "https://apis.roblox.com/universes/v1/${UNIVERSE_ID}/places/${PLACE_ID}/versions?versionType=Published" \
-            --header "x-api-key: ${ROBLOX_API_KEY}" \
-            --header "Content-Type: application/xml" \
-            --data-binary "@Piter_RP_v02.rbxlx"
+          request=$(jq -nc --argjson id "$PLACE_ID" '{assetId:$id,assetType:"Place",published:true}')
+          curl --fail-with-body --silent --show-error --request PATCH \
+            "https://apis.roblox.com/assets/v1/assets/$PLACE_ID" \
+            --header "x-api-key: $ROBLOX_API_KEY" \
+            --form "request=$request" \
+            --form 'fileContent=@Piter_RP_v02.rbxlx;type=application/xml' | tee operation.json
+          operation=$(jq -er '.path | select(startswith("operations/"))' operation.json)
+          for attempt in $(seq 1 60); do
+            curl --fail-with-body --silent --show-error --retry 3 \
+              "https://apis.roblox.com/assets/v1/$operation" \
+              --header "x-api-key: $ROBLOX_API_KEY" > result.json
+            cat result.json
+            if jq -e '.done == true' result.json >/dev/null; then
+              jq -e '.response.isPublished == true and (.error == null)' result.json
+              exit $?
+            fi
+            sleep 3
+          done
+          echo "::error::Roblox operation did not complete"
+          exit 1
