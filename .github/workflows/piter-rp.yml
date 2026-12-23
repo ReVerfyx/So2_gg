@@ -1,0 +1,47 @@
+name: Build and publish Piter RP v0.2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'piter-rp/**'
+      - '.github/workflows/piter-rp.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: roblox-place-79281925900541
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify place
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          cat piter-rp/place/part-*.xml > build/Piter_RP_v02.rbxlx
+          echo 'c7bafa9e3dc799f0421ce604d90689e38716581fb274e933e17c6e5f09249a6c  build/Piter_RP_v02.rbxlx' | sha256sum -c -
+          python3 -c 'import xml.etree.ElementTree as ET; r=ET.parse("build/Piter_RP_v02.rbxlx").getroot(); assert r.tag == "roblox"; print("XML valid, instances:", len(r.findall(".//Item")))'
+      - name: Upload place artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Piter-RP-v0.2
+          path: build/Piter_RP_v02.rbxlx
+          if-no-files-found: error
+          retention-days: 30
+      - name: Publish to Roblox Open Cloud
+        if: github.ref == 'refs/heads/main'
+        env:
+          ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "$ROBLOX_API_KEY" ]; then
+            echo "::error::ROBLOX_API_KEY secret is missing"
+            exit 1
+          fi
+          curl --fail-with-body --silent --show-error --request POST \
+            'https://apis.roblox.com/universes/v1/8860447734/places/79281925900541/versions?versionType=Published' \
+            --header "x-api-key: $ROBLOX_API_KEY" \
+            --header 'Content-Type: application/xml' \
+            --data-binary '@build/Piter_RP_v02.rbxlx'

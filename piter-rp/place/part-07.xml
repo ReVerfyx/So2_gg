@@ -1,0 +1,1407 @@
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>0.5</X>
+                <Y>1.1</Y>
+                <Z>12</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4285630100</Color3uint8>
+              <token name="Material">816</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX733">
+            <Properties>
+              <string name="Name">Боковое окно</string>
+              <CoordinateFrame name="CFrame">
+                <X>261.75</X>
+                <Y>4</Y>
+                <Z>63</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>0.35</X>
+                <Y>2.9</Y>
+                <Z>11.4</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4287215051</Color3uint8>
+              <token name="Material">1568</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0.3</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX734">
+            <Properties>
+              <string name="Name">Задняя стена</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>3.55</Y>
+                <Z>68.75</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>13.5</X>
+                <Y>5.8</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4285630100</Color3uint8>
+              <token name="Material">816</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX735">
+            <Properties>
+              <string name="Name">Крыша</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>6.8</Y>
+                <Z>63</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>15.4</X>
+                <Y>0.65</Y>
+                <Z>13.4</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4281090390</Color3uint8>
+              <token name="Material">1088</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX736">
+            <Properties>
+              <string name="Name">Козырек</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>6.35</Y>
+                <Z>55.8</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>8</X>
+                <Y>0.3</Y>
+                <Z>2.8</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4281090390</Color3uint8>
+              <token name="Material">1088</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX737">
+            <Properties>
+              <string name="Name">Фасад низ</string>
+              <CoordinateFrame name="CFrame">
+                <X>250.4</X>
+                <Y>1.65</Y>
+                <Z>57.25</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>4.1</X>
+                <Y>2</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4285630100</Color3uint8>
+              <token name="Material">816</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX738">
+            <Properties>
+              <string name="Name">Фасад окно</string>
+              <CoordinateFrame name="CFrame">
+                <X>250.4</X>
+                <Y>4</Y>
+                <Z>57.25</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>4.1</X>
+                <Y>2.9</Y>
+                <Z>0.35</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4287215051</Color3uint8>
+              <token name="Material">1568</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0.3</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX739">
+            <Properties>
+              <string name="Name">Фасад верх</string>
+              <CoordinateFrame name="CFrame">
+                <X>250.4</X>
+                <Y>5.95</Y>
+                <Z>57.25</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>4.1</X>
+                <Y>1.1</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4285630100</Color3uint8>
+              <token name="Material">816</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX740">
+            <Properties>
+              <string name="Name">Фасад низ</string>
+              <CoordinateFrame name="CFrame">
+                <X>259.6</X>
+                <Y>1.65</Y>
+                <Z>57.25</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>4.1</X>
+                <Y>2</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4285630100</Color3uint8>
+              <token name="Material">816</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX741">
+            <Properties>
+              <string name="Name">Фасад окно</string>
+              <CoordinateFrame name="CFrame">
+                <X>259.6</X>
+                <Y>4</Y>
+                <Z>57.25</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>4.1</X>
+                <Y>2.9</Y>
+                <Z>0.35</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4287215051</Color3uint8>
+              <token name="Material">1568</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0.3</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX742">
+            <Properties>
+              <string name="Name">Фасад верх</string>
+              <CoordinateFrame name="CFrame">
+                <X>259.6</X>
+                <Y>5.95</Y>
+                <Z>57.25</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>4.1</X>
+                <Y>1.1</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4285630100</Color3uint8>
+              <token name="Material">816</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX743">
+            <Properties>
+              <string name="Name">Перемычка двери</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>6</Y>
+                <Z>57.25</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>5.1</X>
+                <Y>1</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4285630100</Color3uint8>
+              <token name="Material">816</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX744">
+            <Properties>
+              <string name="Name">ACT|door|post3S</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>3.15</Y>
+                <Z>57.2</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>5.0</X>
+                <Y>5</Y>
+                <Z>0.35</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4282274149</Color3uint8>
+              <token name="Material">1088</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX745">
+            <Properties>
+              <string name="Name">Стол дежурного</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>2.2</Y>
+                <Z>66</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>6</X>
+                <Y>2.7</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4282800744</Color3uint8>
+              <token name="Material">1088</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX746">
+            <Properties>
+              <string name="Name">Монитор</string>
+              <CoordinateFrame name="CFrame">
+                <X>254</X>
+                <Y>4</Y>
+                <Z>66</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>2</X>
+                <Y>1.15</Y>
+                <Z>0.25</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280694336</Color3uint8>
+              <token name="Material">272</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Seat" referent="RBX747">
+            <Properties>
+              <string name="Name">Сиденье</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>1.4</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>2</X>
+                <Y>0.5</Y>
+                <Z>1.4</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4282798428</Color3uint8>
+              <token name="Material">1312</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX748">
+            <Properties>
+              <string name="Name">ACT|job|police</string>
+              <CoordinateFrame name="CFrame">
+                <X>253</X>
+                <Y>4</Y>
+                <Z>65.2</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1</X>
+                <Y>0.45</Y>
+                <Z>1</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4284000983</Color3uint8>
+              <token name="Material">288</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX749">
+            <Properties>
+              <string name="Name">ACT|work|police:post3S</string>
+              <CoordinateFrame name="CFrame">
+                <X>257</X>
+                <Y>4</Y>
+                <Z>65.2</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1</X>
+                <Y>0.45</Y>
+                <Z>1</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4284000983</Color3uint8>
+              <token name="Material">288</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX750">
+            <Properties>
+              <string name="Name">ACT|postStatus|3S</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>4</Y>
+                <Z>65.2</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1</X>
+                <Y>0.45</Y>
+                <Z>1</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4283876243</Color3uint8>
+              <token name="Material">288</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX751">
+            <Properties>
+              <string name="Name">Вывеска</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>5.6</Y>
+                <Z>56.95</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>12.8</X>
+                <Y>1.25</Y>
+                <Z>0.25</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280234043</Color3uint8>
+              <token name="Material">1088</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+            <Item class="SurfaceGui" referent="RBX752">
+              <Properties>
+                <string name="Name">Sign</string>
+                <token name="Face">5</token>
+                <bool name="AlwaysOnTop">false</bool>
+                <float name="PixelsPerStud">40</float>
+                <token name="SizingMode">1</token>
+              </Properties>
+              <Item class="TextLabel" referent="RBX753">
+                <Properties>
+                  <string name="Name">Text</string>
+                  <string name="Text">ПОЛИЦИЯ • ПОСТ 3S</string>
+                  <bool name="TextScaled">true</bool>
+                  <bool name="TextWrapped">true</bool>
+                  <float name="BackgroundTransparency">1</float>
+                  <Color3 name="TextColor3">
+                    <R>0.9686274509803922</R>
+                    <G>0.9372549019607843</G>
+                    <B>0.8470588235294118</B>
+                  </Color3>
+                  <token name="Font">4</token>
+                  <UDim2 name="Size">
+                    <XS>1</XS>
+                    <XO>0</XO>
+                    <YS>1</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                </Properties>
+              </Item>
+            </Item>
+          </Item>
+          <Item class="Part" referent="RBX754">
+            <Properties>
+              <string name="Name">Светильник</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>6</Y>
+                <Z>63</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1.2</X>
+                <Y>0.35</Y>
+                <Z>1.2</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4294960554</Color3uint8>
+              <token name="Material">288</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+            <Item class="PointLight" referent="RBX755">
+              <Properties>
+                <string name="Name">Light</string>
+                <float name="Brightness">1.2</float>
+                <float name="Range">19</float>
+                <Color3 name="Color">
+                  <R>1.0</R>
+                  <G>0.8862745098039215</G>
+                  <B>0.7254901960784313</B>
+                </Color3>
+                <bool name="Shadows">true</bool>
+              </Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="RBX756">
+            <Properties>
+              <string name="Name">Стойка знака</string>
+              <CoordinateFrame name="CFrame">
+                <X>247</X>
+                <Y>2.3</Y>
+                <Z>59</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>0.25</X>
+                <Y>4.4</Y>
+                <Z>0.25</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4282534994</Color3uint8>
+              <token name="Material">1088</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX757">
+            <Properties>
+              <string name="Name">Вывеска</string>
+              <CoordinateFrame name="CFrame">
+                <X>247</X>
+                <Y>4.2</Y>
+                <Z>59</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>2.3</X>
+                <Y>1.5</Y>
+                <Z>0.22</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280234043</Color3uint8>
+              <token name="Material">1088</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+            <Item class="SurfaceGui" referent="RBX758">
+              <Properties>
+                <string name="Name">Sign</string>
+                <token name="Face">5</token>
+                <bool name="AlwaysOnTop">false</bool>
+                <float name="PixelsPerStud">40</float>
+                <token name="SizingMode">1</token>
+              </Properties>
+              <Item class="TextLabel" referent="RBX759">
+                <Properties>
+                  <string name="Name">Text</string>
+                  <string name="Text">ДПС</string>
+                  <bool name="TextScaled">true</bool>
+                  <bool name="TextWrapped">true</bool>
+                  <float name="BackgroundTransparency">1</float>
+                  <Color3 name="TextColor3">
+                    <R>0.9686274509803922</R>
+                    <G>0.9372549019607843</G>
+                    <B>0.8470588235294118</B>
+                  </Color3>
+                  <token name="Font">4</token>
+                  <UDim2 name="Size">
+                    <XS>1</XS>
+                    <XO>0</XO>
+                    <YS>1</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                </Properties>
+              </Item>
+            </Item>
+          </Item>
+          <Item class="Part" referent="RBX760">
+            <Properties>
+              <string name="Name">Маяк</string>
+              <CoordinateFrame name="CFrame">
+                <X>255</X>
+                <Y>7.25</Y>
+                <Z>63</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1.8</X>
+                <Y>0.35</Y>
+                <Z>0.8</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4281698279</Color3uint8>
+              <token name="Material">288</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX761">
+            <Properties>
+              <string name="Name">Дежурный туловище</string>
+              <CoordinateFrame name="CFrame">
+                <X>256</X>
+                <Y>4</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1.5</X>
+                <Y>2</Y>
+                <Z>0.8</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280958808</Color3uint8>
+              <token name="Material">1312</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX762">
+            <Properties>
+              <string name="Name">Дежурный голова</string>
+              <CoordinateFrame name="CFrame">
+                <X>256</X>
+                <Y>5.45</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1.05</X>
+                <Y>1.05</Y>
+                <Z>1.05</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4290745975</Color3uint8>
+              <token name="Material">272</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+              <token name="shape">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX763">
+            <Properties>
+              <string name="Name">Фуражка</string>
+              <CoordinateFrame name="CFrame">
+                <X>256</X>
+                <Y>5.94</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>1.3</X>
+                <Y>0.3</Y>
+                <Z>1.2</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280497227</Color3uint8>
+              <token name="Material">1312</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX764">
+            <Properties>
+              <string name="Name">Рука</string>
+              <CoordinateFrame name="CFrame">
+                <X>255.05</X>
+                <Y>4</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>0.4</X>
+                <Y>1.6</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280958808</Color3uint8>
+              <token name="Material">1312</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX765">
+            <Properties>
+              <string name="Name">Нога</string>
+              <CoordinateFrame name="CFrame">
+                <X>255.63</X>
+                <Y>2.3</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>0.6</X>
+                <Y>1.6</Y>
+                <Z>0.6</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280956488</Color3uint8>
+              <token name="Material">1312</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX766">
+            <Properties>
+              <string name="Name">Рука</string>
+              <CoordinateFrame name="CFrame">
+                <X>256.95</X>
+                <Y>4</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>0.4</X>
+                <Y>1.6</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280958808</Color3uint8>
+              <token name="Material">1312</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="RBX767">
+            <Properties>
+              <string name="Name">Нога</string>
+              <CoordinateFrame name="CFrame">
+                <X>256.37</X>
+                <Y>2.3</Y>
+                <Z>67.5</Z>
+                <R00>1.0</R00>
+                <R01>0</R01>
+                <R02>0.0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.0</R20>
+                <R21>0</R21>
+                <R22>1.0</R22>
+              </CoordinateFrame>
+              <Vector3 name="size">
+                <X>0.6</X>
+                <Y>1.6</Y>
+                <Z>0.6</Z>
+              </Vector3>
+              <Color3uint8 name="Color3uint8">4280956488</Color3uint8>
+              <token name="Material">1312</token>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <float name="Transparency">0</float>
+              <token name="TopSurface">0</token>
+              <token name="BottomSurface">0</token>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item class="SpawnLocation" referent="RBX5076">
+        <Properties>
+          <string name="Name">SpawnLocation</string>
+          <CoordinateFrame name="CFrame">
+            <X>-285</X>
+            <Y>1.2</Y>
+            <Z>-157</Z>
+            <R00>1.0</R00>
+            <R01>0</R01>
+            <R02>0.0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>-0.0</R20>
+            <R21>0</R21>
+            <R22>1.0</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>6</X>
+            <Y>0.5</Y>
+            <Z>6</Z>
+          </Vector3>
+          <Color3uint8 name="Color3uint8">4285177262</Color3uint8>
+          <token name="Material">272</token>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">true</bool>
+          <float name="Transparency">0.3</float>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <bool name="Neutral">true</bool>
+          <float name="Duration">0</float>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="Lighting" referent="RBX5121">
+    <Properties>
+      <string name="Name">Lighting</string>
+      <float name="Brightness">2</float>
+      <float name="ClockTime">17</float>
+      <bool name="GlobalShadows">true</bool>
+      <Color3 name="Ambient">
+        <R>0.39215686274509803</R>
+        <G>0.43529411764705883</G>
+        <B>0.49019607843137253</B>
+      </Color3>
+      <Color3 name="OutdoorAmbient">
+        <R>0.5294117647058824</R>
+        <G>0.5686274509803921</G>
+        <B>0.615686274509804</B>
+      </Color3>
+    </Properties>
+  </Item>
+  <Item class="ServerScriptService" referent="RBX5122">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="Script" referent="RBX5123">
+      <Properties>
+        <string name="Name">PiterServer</string>
+        <ProtectedString name="Source">local Players=game:GetService('Players')
+local RS=game:GetService('ReplicatedStorage')
+local PPS=game:GetService('ProximityPromptService')
+local Tween=game:GetService('TweenService')
+local Lighting=game:GetService('Lighting')
+local Run=game:GetService('RunService')
+local DS=game:GetService('DataStoreService')
+local city=workspace:WaitForChild('PiterCity')
+local rem=Instance.new('RemoteEvent'); rem.Name='CityEvent'; rem.Parent=RS
+local store
+if not Run:IsStudio() then local ok,result=pcall(function() return DS:GetDataStore('PiterRP_v1') end); if ok then store=result end end
+local data,limits,doorState,robbed={}, {}, {}, {}
+local jobs={clean={'Дворник',100}, courier={'Курьер',160}, loader={'Грузчик',130}, mechanic={'Механик',190}, seller={'Продавец',120}, police={'Полицейский',350}}
+local dialogue={'Диспетчер: из городского архива исчезло дело о реконструкции набережной. Найди копию.', 'Архивариус: в деле не хватает страницы. На ней был номер старой записи из мастерской.', 'Механик: вот запись. На ней виден курьер, который передал папку в кофейне.', 'Свидетель: папку подменили, а оригинал сохранился у меня. Отнеси его в мэрию.', 'Архив восстановлен. Дело №17 раскрыто! +700 ₽'}
+local story={'Вокзал: поговорите с диспетчером','Архив: изучите пропавшее дело','Мастерская: получите запись','Кафе: поговорите со свидетелем','Мэрия: передайте материалы','Дело раскрыто. Город свободен для RP.'}
+local function message(p,s) if p.Parent then rem:FireClient(p,'notice',s) end end
+local function sync(p)
+ local d=data[p]; if not d then return end
+ p:SetAttribute('Cash',d.cash); p:SetAttribute('Job',jobs[d.job] and jobs[d.job][1] or 'Безработный'); p:SetAttribute('Wanted',d.wanted); p:SetAttribute('Loot',d.loot); p:SetAttribute('Story',story[d.story] or story[1]); p:SetAttribute('Progress',d.progress or 0)
+ local ls=p:FindFirstChild('leaderstats'); if ls then ls['₽'].Value=d.cash end
+end
+local function save(p)
+ local d=data[p]; if not d or not d.loaded or Run:IsStudio() or not store then return end
+ local snapshot={cash=d.cash,job=d.job,story=d.story,loot=d.loot,wanted=d.wanted,owned=d.owned}
+ local ok,err=pcall(function() store:UpdateAsync('u_'..p.UserId,function() return snapshot end) end); if not ok then warn('Save:',err) end
+end
+local function prompt(part,action,object,hold)
+ local q=Instance.new('ProximityPrompt'); q.ActionText=action; q.ObjectText=object; q.HoldDuration=hold or 0; q.MaxActivationDistance=9; q.RequiresLineOfSight=false; q.Parent=part; return q
+end
+local function tool(p)
+ local bag=p:FindFirstChildOfClass('Backpack'); if not bag or bag:FindFirstChild('RP Импульс') or (p.Character and p.Character:FindFirstChild('RP Импульс')) then return end
+ local t=Instance.new('Tool'); t.Name='RP Импульс'; t.ToolTip='Игровой нелетальный импульс'; t.CanBeDropped=false
+ local h=Instance.new('Part'); h.Name='Handle'; h.Size=Vector3.new(.45,.7,1.3); h.Color=Color3.fromRGB(57,72,90); h.Material=Enum.Material.Metal; h.CanCollide=false; h.Massless=true; h.Parent=t; t.Parent=bag
+end
+local function char(p,c)
+ local hum=c:WaitForChild('Humanoid',10); local root=c:WaitForChild('HumanoidRootPart',10); if not hum or not root then return end
+ hum.WalkSpeed=12; hum.UseJumpPower=true; hum.JumpPower=36
+ local a=prompt(root,'Задержать','Игрок в розыске',1); a.Name='Arrest'; a.Enabled=(data[p] and data[p].wanted&gt;0) or false
+ p:GetAttributeChangedSignal('Wanted'):Connect(function() if a.Parent then a.Enabled=(p:GetAttribute('Wanted') or 0)&gt;0 end end)
+ if data[p] and data[p].owned then task.defer(tool,p) end
+end
+local function join(p)
+ if data[p] then return end
+ local d={cash=750,job='',wanted=0,loot=0,story=1,progress=0,owned=false,loaded=Run:IsStudio()}; data[p]=d
+ if not Run:IsStudio() and store then local ok,v=pcall(function() return store:GetAsync('u_'..p.UserId) end); d.loaded=ok; if ok and type(v)=='table' then d.cash=math.clamp(tonumber(v.cash) or 750,0,100000000); d.job=jobs[v.job] and v.job or ''; d.story=math.clamp(math.floor(tonumber(v.story) or 1),1,#story); d.loot=math.clamp(math.floor(tonumber(v.loot) or 0),0,99); d.wanted=math.clamp(math.floor(tonumber(v.wanted) or 0),0,5); d.owned=v.owned==true end end
+ if not p.Parent then data[p]=nil; return end
+ local ls=Instance.new('Folder'); ls.Name='leaderstats'; ls.Parent=p; local v=Instance.new('IntValue'); v.Name='₽'; v.Parent=ls; sync(p)
+ p.CharacterAdded:Connect(function(c) char(p,c) end); if p.Character then task.spawn(char,p,p.Character) end
+end
+Players.PlayerAdded:Connect(join); for _,p in Players:GetPlayers() do task.spawn(join,p) end
+Players.PlayerRemoving:Connect(function(p) save(p); data[p]=nil; limits[p]=nil end)
+game:BindToClose(function() local pending=0; for p in pairs(data) do pending+=1; task.spawn(function() save(p); pending-=1 end) end; local untilTime=os.clock()+25; while pending&gt;0 and os.clock()&lt;untilTime do task.wait(.1) end end)
+task.spawn(function() while task.wait(90) do for p in pairs(data) do task.spawn(save,p) end end end)
+local texts={door={'Открыть / закрыть','Дверь',0}, job={'Устроиться','Вакансия',0}, work={'Выполнить','Рабочая точка',2}, robbery={'Начать RP-событие','Магазин',4}, fence={'Обменять добычу','Скупщик',1}, buy={'Купить: 500 ₽','RP Импульс',0}, story={'Взаимодействовать','Дело № 17',1}, atm={'Получить справку','Банкомат',0}, seat={'Сесть','Скамейка',0}, postStatus={'Проверить сводку','Дежурный пост ДПС',0}}
+for _,part in city:GetDescendants() do
+ if part:IsA('BasePart') then
+  local kind,arg=part.Name:match('^ACT|([^|]+)|(.+)$')
+  if kind and texts[kind] then local info=texts[kind]; local obj=info[2]; if kind=='work' then local actions={clean='Убрать мусор',courier='Передать посылку',loader='Принять груз',mechanic='Проверить оборудование',seller='Обслужить заказ',police='Проверить район'}; info={actions[arg:match('^[^:]+')] or info[1],info[2],info[3]} end; if kind=='job' or kind=='work' then obj=jobs[arg:match('^[^:]+')] and jobs[arg:match('^[^:]+')][1] or obj end; prompt(part,info[1],obj,info[3]); if kind=='door' then doorState[part]={base=part.CFrame,open=false,busy=false} end end
+ end
+end
+local function near(p,part,distance)
+ local c=p.Character; local root=c and c:FindFirstChild('HumanoidRootPart'); local h=c and c:FindFirstChildOfClass('Humanoid'); return root and h and h.Health&gt;0 and (root.Position-part.Position).Magnitude&lt;=distance
+end
+local function throttle(p,key,seconds)
+ local t=limits[p] or {}; limits[p]=t; local now=os.clock(); if t[key] and now-t[key]&lt;seconds then return false end; t[key]=now; return true
+end
+PPS.PromptTriggered:Connect(function(q,p)
+ local d=data[p]; local part=q.Parent; if not d or not part or not part:IsA('BasePart') or not q.Enabled or not near(p,part,12) or not throttle(p,'prompt',.35) then return end
+ if q.Name=='Arrest' then
+  local target=Players:GetPlayerFromCharacter(part.Parent); local td=target and data[target]; if target==p or d.job~='police' or not td or td.wanted&lt;=0 then return end
+  td.wanted=0; td.loot=0; td.cash=math.max(0,td.cash-150); d.cash+=350; sync(target); sync(p); message(p,'Задержание оформлено: +350 ₽'); message(target,'RP-задержание: добыча изъята.'); local jail=city:FindFirstChild('JailSpawn',true); if jail and target.Character then target.Character:PivotTo(jail.CFrame+CFrame.new(0,3,0).Position) end; return
+ end
+ if not part:IsDescendantOf(city) then return end
+ local kind,arg=part.Name:match('^ACT|([^|]+)|(.+)$'); if not kind then return end
+ if kind=='door' then
+  local s=doorState[part]; if not s or s.busy then return end; s.busy=true; s.open=not s.open; local to=s.open and s.base*CFrame.new(5,0,0) or s.base
+  if s.open then part.CanCollide=false end; local tw=Tween:Create(part,TweenInfo.new(.55,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{CFrame=to}); tw:Play(); tw.Completed:Connect(function() s.busy=false; if not s.open then part.CanCollide=true end end)
+ elseif kind=='job' and jobs[arg] then
+  if arg=='police' and d.wanted&gt;0 then message(p,'Сначала завершите розыск.'); return end; d.job=arg; d.progress=0; d.lastWork=nil; message(p,'Новая работа: '..jobs[arg][1])
+ elseif kind=='work' then
+  local j=arg:match('^[^:]+'); if d.job~=j or not jobs[j] then message(p,'Устройтесь на эту работу.'); return end
+  if d.lastWork==arg or not throttle(p,'work',4) then message(p,'Перейдите к другой рабочей точке.'); return end
+  d.lastWork=arg; d.progress+=1; if j=='clean' then local old=part.Transparency; part.Transparency=1; q.Enabled=false; task.delay(15,function() if part.Parent then part.Transparency=old; q.Enabled=true end end) end; local pay=jobs[j][2]; if d.progress%5==0 then pay+=100 end; d.cash+=pay; message(p,'Работа выполнена: +'..pay..' ₽')
+ elseif kind=='postStatus' then
+  if d.job~='police' then message(p,'Пост ДПС: здесь можно устроиться в полицию.'); return end
+  local count=0; for _,od in pairs(data) do if od.wanted&gt;0 then count+=1 end end; message(p,'Сводка поста '..arg..': игроков в розыске — '..count..'.')
+ elseif kind=='robbery' then
+  if d.job=='police' then message(p,'Полиция не участвует в этом RP-событии.'); return end
+  if (robbed[part] or 0)&gt;os.clock() then message(p,'Событие временно недоступно.'); return end
+  robbed[part]=os.clock()+75; d.loot=math.min(99,d.loot+2); d.wanted=math.min(5,d.wanted+1); message(p,'Получено 2 игровых предмета. Розыск повышен.'); for other,od in pairs(data) do if od.job=='police' then message(other,'Диспетчер: RP-событие в районе '..arg) end end
+ elseif kind=='fence' then
+  if d.job=='police' or d.loot==0 then message(p,'Нет предметов для обмена.'); return end; local n=d.loot*220; d.loot=0; d.cash+=n; message(p,'Обмен завершён: +'..n..' ₽')
+ elseif kind=='buy' then
+  if d.owned then tool(p); message(p,'Предмет уже куплен.'); return end; if d.cash&lt;500 then message(p,'Недостаточно денег.'); return end; d.cash-=500; d.owned=true; tool(p); message(p,'Игровой импульс куплен. Используйте в RP.')
+ elseif kind=='story' then
+  local stage=tonumber(arg); if stage~=d.story then message(p,story[d.story]); return end; d.story+=1; d.cash+=stage==5 and 700 or 100; message(p,dialogue[stage])
+ elseif kind=='atm' then message(p,'Баланс: '..d.cash..' ₽ | Предметов: '..d.loot)
+ elseif kind=='seat' then local h=p.Character and p.Character:FindFirstChildOfClass('Humanoid'); if h and part:IsA('Seat') then part:Sit(h) end end
+ sync(p)
+end)
+rem.OnServerEvent:Connect(function(p,action,value)
+ local d=data[p]; if not d then return end; local c=p.Character; local h=c and c:FindFirstChildOfClass('Humanoid'); local root=c and c:FindFirstChild('HumanoidRootPart'); if not h or not root or h.Health&lt;=0 then return end
+ if action=='sprint' and type(value)=='boolean' and throttle(p,'sprint',.15) then Tween:Create(h,TweenInfo.new(.22),{WalkSpeed=value and 19 or 12}):Play()
+ elseif action=='pulse' and throttle(p,'pulse',1.8) and d.owned and c:FindFirstChild('RP Импульс') then
+  local origin=root.Position+Vector3.new(0,1,0); local direction=root.CFrame.LookVector*32; local params=RaycastParams.new(); params.FilterType=Enum.RaycastFilterType.Exclude; params.FilterDescendantsInstances={c}; local result=workspace:Raycast(origin,direction,params); local finish=result and result.Position or origin+direction
+  local fx=Instance.new('Part'); fx.Anchored=true; fx.CanCollide=false; fx.CanQuery=false; fx.Material=Enum.Material.Neon; fx.Color=Color3.fromRGB(110,205,255); fx.Size=Vector3.new(.13,.13,math.max(.1,(finish-origin).Magnitude)); fx.CFrame=CFrame.lookAt((origin+finish)/2,finish); fx.Parent=workspace; game:GetService('Debris'):AddItem(fx,.13)
+  local target=result and Players:GetPlayerFromCharacter(result.Instance:FindFirstAncestorOfClass('Model')); if target and target~=p and data[target] and d.job=='police' and data[target].wanted&gt;0 then local th=target.Character and target.Character:FindFirstChildOfClass('Humanoid'); if th then th.WalkSpeed=6; task.delay(2,function() if th.Parent then th.WalkSpeed=12 end end); message(target,'Игровой эффект: замедление.') end end
+ end
+end)
+pcall(function() workspace.Terrain:FillBlock(CFrame.new(0,-2.5,0),Vector3.new(680,4,72),Enum.Material.Water) end)
+workspace.Terrain.WaterColor=Color3.fromRGB(57,92,112); workspace.Terrain.WaterReflectance=.35; workspace.Terrain.WaterWaveSize=.13
+Lighting.ClockTime=17; Lighting.Brightness=2; Lighting.Ambient=Color3.fromRGB(100,111,125); Lighting.OutdoorAmbient=Color3.fromRGB(135,145,157); Lighting.GlobalShadows=true
+pcall(function() Lighting.Technology=Enum.Technology.Future end)
+local at=Instance.new('Atmosphere'); at.Density=.25; at.Offset=.15; at.Color=Color3.fromRGB(198,213,229); at.Decay=Color3.fromRGB(112,127,148); at.Glare=.12; at.Haze=1.2; at.Parent=Lighting
+local cc=Instance.new('ColorCorrectionEffect'); cc.Saturation=-.12; cc.Contrast=.06; cc.Parent=Lighting
+local bloom=Instance.new('BloomEffect'); bloom.Intensity=.18; bloom.Size=24; bloom.Threshold=1.5; bloom.Parent=Lighting
+local lamps={}; for _,v in city:GetDescendants() do if v:IsA('PointLight') and v:IsDescendantOf(city:FindFirstChild('Городские детали')) then table.insert(lamps,v) end end
+task.spawn(function() while task.wait(3) do Lighting.ClockTime=(Lighting.ClockTime+.045)%24; local on=Lighting.ClockTime&gt;17.5 or Lighting.ClockTime&lt;7; for _,l in lamps do l.Enabled=on end end end)
+</ProtectedString>
+        <bool name="Disabled">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="RBX5127">
+      <Properties>
+        <string name="Name">DrawbridgeController</string>
+        <ProtectedString name="Source">-- Server-owned drawbridges. All coordinates and names belong to the fictional RP map.
+local TweenService=game:GetService('TweenService')
+local Players=game:GetService('Players')
+local Lighting=game:GetService('Lighting')
+local RunService=game:GetService('RunService')
+local RS=game:GetService('ReplicatedStorage')
+local city=workspace:WaitForChild('PiterCity')
+local remote=RS:WaitForChild('CityEvent')
+local bridges=city:WaitForChild('Drawbridges')
+local green=Color3.fromRGB(80,218,122)
+local amber=Color3.fromRGB(255,178,55)
+local red=Color3.fromRGB(244,64,59)
+local function notify(s) remote:FireAllClients('notice',s) end
+local function initialize(model)
+ local index=tonumber(model.Name:match('^%d+'))
+ local title=model.Name:sub(3)
+ local leaves,gates,signals,barriers={},{},{},{}
+ local x=model.HingeNorth.Position.X
+ for _,side in ipairs({'North','South'}) do
+  local leaf=model['Leaf'..side]
+  local pivot=model['Hinge'..side]
+  pivot.CanQuery=false; pivot.CanTouch=false
+  table.insert(leaves,{model=leaf,hinge=pivot.CFrame,base=leaf:GetPivot(),sign=side=='North' and -1 or 1})
+  table.insert(signals,model['Signal'..side])
+  table.insert(barriers,model['Barrier'..side])
+  for _,arm in ipairs({'L','R'}) do
+   local gate=model['Gate'..side..arm]; local gp=model['GatePivot'..side..arm]
+   gp.CanQuery=false; gp.CanTouch=false
+   table.insert(gates,{part=gate,hinge=gp.CFrame,base=gate.CFrame,sign=arm=='L' and 1 or -1})
+  end
+ end
+ local function lamps(color)
+  for _,lamp in ipairs(signals) do lamp.Color=color; lamp.SignalLight.Color=color end
+ end
+ local function animate(duration,apply)
+  local v=Instance.new('NumberValue'); v.Value=0
+  local conn=v.Changed:Connect(apply)
+  local tween=TweenService:Create(v,TweenInfo.new(duration,Enum.EasingStyle.Sine,Enum.EasingDirection.InOut),{Value=1})
+  tween:Play(); tween.Completed:Wait(); apply(1); conn:Disconnect(); v:Destroy()
+ end
+ local function gatePosition(a)
+  for _,g in ipairs(gates) do g.part.CFrame=g.hinge*CFrame.Angles(0,0,g.sign*a)*g.hinge:ToObjectSpace(g.base) end
+ end
+ local function leafPosition(a)
+  for _,l in ipairs(leaves) do l.model:PivotTo(l.hinge*CFrame.Angles(l.sign*a,0,0)*l.hinge:ToObjectSpace(l.base)) end
+ end
+ local function blocking(enabled)
+  for _,b in ipairs(barriers) do b.CanCollide=enabled; b.CanQuery=enabled; b.CanTouch=false end
+ end
+ local function occupied()
+  for _,p in ipairs(Players:GetPlayers()) do
+   local char=p.Character; local r=char and char:FindFirstChild('HumanoidRootPart'); local h=char and char:FindFirstChildOfClass('Humanoid')
+   if r and h and h.Health&gt;0 and math.abs(r.Position.X-x)&lt;17 and math.abs(r.Position.Z)&lt;43 and r.Position.Y&gt;-.5 and r.Position.Y&lt;45 then return true end
+  end
+  return false
+ end
+ local state='Closed'; local demoUntil=0
+ local function status(s) state=s; model:SetAttribute('BridgeState',s) end
+ gatePosition(math.rad(82)); leafPosition(0); blocking(false); lamps(green); status('Closed')
+ local function openBridge()
+  status('Warning'); lamps(amber); notify(title..' мост: разводка через 8 секунд. Освободите мост.')
+  task.wait(8)
+  status('ClosingGates'); lamps(red)
+  animate(2.5,function(a) gatePosition(math.rad(82)*(1-a)) end)
+  -- Do not raise a deck with players on it. If somebody remains, cancel this cycle.
+  local deadline=os.clock()+25
+  while occupied() and os.clock()&lt;deadline do task.wait(.5) end
+  if occupied() then
+   notify(title..' мост: разводка отложена, полотно занято.')
+   animate(2.5,function(a) gatePosition(math.rad(82)*a) end); blocking(false); lamps(green); status('Closed'); return false
+  end
+  blocking(true); status('Opening'); animate(12,function(a) leafPosition(math.rad(72)*a) end); status('Open')
+  notify(title..' мост разведён.'); return true
+ end
+ local function closeBridge()
+  status('Closing'); animate(12,function(a) leafPosition(math.rad(72)*(1-a)) end)
+  status('OpeningGates'); animate(2.5,function(a) gatePosition(math.rad(82)*a) end)
+  blocking(false); lamps(green); status('Closed'); notify(title..' мост: движение открыто.')
+ end
+ local control=model:FindFirstChild('ACT|bridgeTest|'..index)
+ if control and RunService:IsStudio() then
+  local p=Instance.new('ProximityPrompt'); p.Name='BridgeTest'; p.ActionText='Проверить разводку'; p.ObjectText=title..' мост (Studio)'; p.HoldDuration=1; p.MaxActivationDistance=9; p.Parent=control
+  p.Triggered:Connect(function(player)
+   local r=player.Character and player.Character:FindFirstChild('HumanoidRootPart')
+   if not r or (r.Position-control.Position).Magnitude&gt;12 then return end
+   if state=='Closed' then demoUntil=os.clock()+75 else remote:FireClient(player,'notice','Мост уже выполняет цикл.') end
+  end)
+ elseif control then control.Transparency=1; control.CanCollide=false; control.CanQuery=false end
+ local from=1+(index-1)*.25; local untilHour=4.5+(index-1)*.25
+ model:SetAttribute('OpeningHour',from); model:SetAttribute('ClosingHour',untilHour)
+ task.spawn(function()
+  while model.Parent do
+   local hour=Lighting.ClockTime; local scheduled=hour&gt;=from and hour&lt;untilHour
+   local want=scheduled or os.clock()&lt;demoUntil
+   if want and state=='Closed' then
+    local success=openBridge()
+    if success and demoUntil&gt;0 then demoUntil=os.clock()+20 end
+    if not success then demoUntil=0; task.wait(15) end
+   elseif not want and state=='Open' then closeBridge() end
+   task.wait(1)
+  end
+ end)
+end
+for _,model in ipairs(bridges:GetChildren()) do if model:IsA('Model') then initialize(model) end end
+</ProtectedString>
+        <bool name="Disabled">false</bool>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterPlayer" referent="RBX5124">
+    <Properties>
+      <string name="Name">StarterPlayer</string>
+    </Properties>
+    <Item class="StarterPlayerScripts" referent="RBX5125">
+      <Properties>
+        <string name="Name">StarterPlayerScripts</string>
+      </Properties>
+      <Item class="LocalScript" referent="RBX5126">
+        <Properties>
+          <string name="Name">PiterClient</string>
+          <ProtectedString name="Source">local P=game:GetService('Players').LocalPlayer
+local RS=game:GetService('ReplicatedStorage'); local Tween=game:GetService('TweenService'); local CAS=game:GetService('ContextActionService'); local Run=game:GetService('RunService')
+local event=RS:WaitForChild('CityEvent')
+local gui=Instance.new('ScreenGui'); gui.Name='PiterHUD'; gui.ResetOnSpawn=false; gui.IgnoreGuiInset=false; gui.Parent=P:WaitForChild('PlayerGui')
+local function frame(parent,pos,size,color)
+ local f=Instance.new('Frame'); f.Position=pos; f.Size=size; f.BackgroundColor3=color; f.BackgroundTransparency=.13; f.BorderSizePixel=0; f.Parent=parent; local corner=Instance.new('UICorner'); corner.CornerRadius=UDim.new(0,12); corner.Parent=f; local stroke=Instance.new('UIStroke'); stroke.Color=Color3.fromRGB(135,158,177); stroke.Transparency=.7; stroke.Parent=f; return f
+end
+local function label(parent,text,pos,size,fontSize,color)
+ local l=Instance.new('TextLabel'); l.BackgroundTransparency=1; l.Position=pos; l.Size=size; l.Text=text; l.Font=Enum.Font.GothamMedium; l.TextSize=fontSize; l.TextColor3=color or Color3.fromRGB(236,242,248); l.TextXAlignment=Enum.TextXAlignment.Left; l.TextWrapped=true; l.Parent=parent; return l
+end
+local dark=Color3.fromRGB(17,26,38); local muted=Color3.fromRGB(158,181,201)
+local panel=frame(gui,UDim2.fromOffset(14,14),UDim2.fromOffset(255,144),dark)
+label(panel,'ПЕТЕРБУРГ • RP',UDim2.fromOffset(13,9),UDim2.fromOffset(230,19),15,muted)
+local cash=label(panel,'750 ₽',UDim2.fromOffset(13,32),UDim2.fromOffset(230,32),25)
+local job=label(panel,'',UDim2.fromOffset(13,69),UDim2.fromOffset(230,21),15)
+local wanted=label(panel,'',UDim2.fromOffset(13,92),UDim2.fromOffset(230,21),14)
+local loot=label(panel,'',UDim2.fromOffset(13,114),UDim2.fromOffset(230,20),13,muted)
+local quest=frame(gui,UDim2.new(1,-14,0,14),UDim2.fromOffset(250,79),dark); quest.AnchorPoint=Vector2.new(1,0)
+label(quest,'ДЕЛО № 17',UDim2.fromOffset(12,7),UDim2.fromOffset(225,19),13,muted)
+local qt=label(quest,'',UDim2.fromOffset(12,29),UDim2.fromOffset(225,43),14)
+local nav=label(quest,'',UDim2.fromOffset(12,72),UDim2.fromOffset(225,22),13,muted); quest.Size=UDim2.fromOffset(250,103)
+local targets={{'Вокзал',Vector3.new(-285,1,-190)},{'Архив',Vector3.new(-75,1,-77)},{'Мастерская',Vector3.new(-150,1,-77)},{'Кафе',Vector3.new(75,1,-190)},{'Мэрия',Vector3.new(-75,1,77)}}
+local note=frame(gui,UDim2.new(.5,0,.76,0),UDim2.new(.8,0,0,78),dark); note.AnchorPoint=Vector2.new(.5,.5); note.Visible=false
+local max=Instance.new('UISizeConstraint'); max.MaxSize=Vector2.new(460,78); max.Parent=note
+local nt=label(note,'',UDim2.fromOffset(12,4),UDim2.new(1,-24,1,-8),16); nt.TextXAlignment=Enum.TextXAlignment.Center
+local serial=0
+local function notify(s) serial+=1; local n=serial; nt.Text=s; note.Visible=true; note.BackgroundTransparency=.13; nt.TextTransparency=0; note.Position=UDim2.new(.5,0,.79,0); Tween:Create(note,TweenInfo.new(.22),{Position=UDim2.new(.5,0,.76,0)}):Play(); task.delay(#s&gt;75 and 8 or 3.5,function() if serial~=n then return end; Tween:Create(note,TweenInfo.new(.25),{BackgroundTransparency=1}):Play(); Tween:Create(nt,TweenInfo.new(.25),{TextTransparency=1}):Play(); task.wait(.26); if serial==n then note.Visible=false end end) end
+local function update()
+ cash.Text=tostring(P:GetAttribute('Cash') or 750)..' ₽'; job.Text='Работа: '..(P:GetAttribute('Job') or 'Безработный'); local w=P:GetAttribute('Wanted') or 0; wanted.Text='Розыск: '..string.rep('★',w)..string.rep('☆',5-w); wanted.TextColor3=w&gt;0 and Color3.fromRGB(255,167,100) or muted; loot.Text='Предметы: '..(P:GetAttribute('Loot') or 0)..'  |  Задания: '..(P:GetAttribute('Progress') or 0); qt.Text=P:GetAttribute('Story') or 'Вокзал: поговорите с диспетчером'
+end
+for _,k in {'Cash','Job','Wanted','Loot','Story','Progress'} do P:GetAttributeChangedSignal(k):Connect(update) end; update()
+event.OnClientEvent:Connect(function(a,b) if a=='notice' then notify(b) end end)
+local sprint=false
+CAS:BindAction('CitySprint',function(_,state) if state==Enum.UserInputState.Begin then sprint=not sprint; event:FireServer('sprint',sprint); CAS:SetTitle('CitySprint',sprint and 'Шаг' or 'Бег') end; return Enum.ContextActionResult.Sink end,true,Enum.KeyCode.LeftShift,Enum.KeyCode.ButtonL3); CAS:SetTitle('CitySprint','Бег'); CAS:SetPosition('CitySprint',UDim2.new(1,-145,1,-170))
+local function setup(c)
+ sprint=false; CAS:SetTitle('CitySprint','Бег'); local function attach(t) if t:IsA('Tool') and t.Name=='RP Импульс' and not t:GetAttribute('LocalBound') then t:SetAttribute('LocalBound',true); t.Activated:Connect(function() event:FireServer('pulse') end) end end
+ c.ChildAdded:Connect(attach); for _,t in c:GetChildren() do attach(t) end
+end
+P.CharacterAdded:Connect(setup); if P.Character then setup(P.Character) end
+Run.RenderStepped:Connect(function(dt)
+ local cam=workspace.CurrentCamera; if not cam then return end; local c=P.Character; local h=c and c:FindFirstChildOfClass('Humanoid'); local moving=h and h.MoveDirection.Magnitude&gt;.1; local target=(sprint and moving) and 78 or 70; cam.FieldOfView+=(target-cam.FieldOfView)*math.min(1,dt*7)
+ local pos=c and c:FindFirstChild('HumanoidRootPart'); nav.Text=''; if pos then local st=P:GetAttribute('Story') or ''; for _,t in targets do if string.find(st,t[1],1,true)==1 then local v=t[2]-pos.Position; local flat=Vector3.new(v.X,0,v.Z); local look=cam.CFrame.LookVector; local right=cam.CFrame.RightVector; local arrow=flat:Dot(look)&gt;math.abs(flat:Dot(right)) and '↑' or (flat:Dot(look)&lt;-math.abs(flat:Dot(right)) and '↓' or (flat:Dot(right)&gt;0 and '→' or '←')); nav.Text=arrow..'  '..math.floor(flat.Magnitude)..' studs'; break end end end; local small=cam.ViewportSize.X&lt;650; panel.Size=UDim2.fromOffset(small and 205 or 255,144); quest.Position=small and UDim2.new(0,14,0,165) or UDim2.new(1,-14,0,14); quest.AnchorPoint=small and Vector2.zero or Vector2.new(1,0)
+end)
+task.delay(2,function() notify('Добро пожаловать! E / касание — действие. Shift — бег.') end)
+</ProtectedString>
+          <bool name="Disabled">false</bool>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="ReplicatedStorage" referent="RBX5128">
+    <Properties>
+      <string name="Name">ReplicatedStorage</string>
+    </Properties>
+  </Item>
+  <Item class="StarterGui" referent="RBX5129">
+    <Properties>
+      <string name="Name">StarterGui</string>
+    </Properties>
+  </Item>
+  <Item class="Players" referent="RBX5130">
+    <Properties>
+      <string name="Name">Players</string>
+    </Properties>
+  </Item>
+  <Item class="Teams" referent="RBX5131">
+    <Properties>
+      <string name="Name">Teams</string>
+    </Properties>
+  </Item>
+  <Item class="SoundService" referent="RBX5132">
+    <Properties>
+      <string name="Name">SoundService</string>
+    </Properties>
+  </Item>
+</roblox>
