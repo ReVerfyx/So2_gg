@@ -1,0 +1,51 @@
+name: Build and publish Piter RP v0.2
+on:
+  push:
+    branches: [piter-rp-v02]
+    paths: [piter-source/READY]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: piter-rp-publish
+  cancel-in-progress: false
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    env:
+      UNIVERSE_ID: "8860447734"
+      PLACE_ID: "79281925900541"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore and verify source
+        run: |
+          cat piter-source/part-{01,02,03,04}.b64 | base64 --decode > source.tar.xz
+          echo '33fa34ab7a9c98967887331afac52d62f2a2c6894a1f755a7133e1b044c6dcfe  source.tar.xz' | sha256sum --check
+          tar -xJf source.tar.xz
+      - name: Build Roblox place
+        run: python3 piter_rp_v02/build.py
+      - name: Validate XML
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          r=ET.parse('Piter_RP_v02.rbxlx').getroot()
+          assert r.tag == 'roblox'
+          assert len(r.findall('.//Item')) > 4000
+          assert len(r.findall('.//ProtectedString[@name="Source"]')) >= 3
+          print("Validated Roblox place XML")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Piter-RP-v02
+          path: Piter_RP_v02.rbxlx
+          if-no-files-found: error
+      - name: Publish to Roblox Open Cloud
+        env:
+          ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
+        run: |
+          test -n "$ROBLOX_API_KEY" || { echo "::error::ROBLOX_API_KEY is missing"; exit 1; }
+          curl --fail-with-body --silent --show-error --request POST \
+            "https://apis.roblox.com/universes/v1/${UNIVERSE_ID}/places/${PLACE_ID}/versions?versionType=Published" \
+            --header "x-api-key: ${ROBLOX_API_KEY}" \
+            --header "Content-Type: application/xml" \
+            --data-binary "@Piter_RP_v02.rbxlx"
